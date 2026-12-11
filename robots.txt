@@ -1,0 +1,6 @@
+# robots.txt untuk Laman Rupa
+User-agent: *
+Allow: /
+
+# Lokasi Sitemap XML
+Sitemap: https://username.github.io/laman-rupa/sitemap.xml
